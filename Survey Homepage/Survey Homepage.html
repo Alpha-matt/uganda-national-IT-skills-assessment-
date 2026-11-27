@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NITA-U | Uganda National IT Skills Assessment 2026</title>
+    <link rel="stylesheet" href="survey.css">
+</head>
+<body>
+    <header>
+        <img src="NITA LOGO.png" alt="Uganda Coat of Arms" style="max-width: 80px; height: auto;">
+        <h1>National Information Technology Authority &mdash; Uganda</h1>
+    </header>
+   
+    <section class="survey-banner">
+        <img src="NITA BRANNER.jpg" alt="Uganda National IT Skills Assessment 2026 Banner">
+        <div class="survey-banner-overlay">
+            <h2>Uganda National IT Skills Assessment 2026</h2>
+        </div>
+    </section>
+
+    <div class="progress-indicator">
+        <div class="step active">Step 1 &mdash; Respondent Details</div>
+        <div class="step">Step 2 &mdash; Skills Assessment</div>
+        <div class="step">Step 3 &mdash; Submit</div>
+    </div>
+    <div class="form-container">
+        <form action="#" method="POST">
+            <fieldset>
+                <legend>Respondent Details</legend>
+
+                <div class="form-group">
+                    <label for="title">Title *</label>
+                    <select id="title" name="title" required>
+                        <option value="" disabled selected>-- Select Title --</option>
+                        <option value="Mr">Mr</option>
+                        <option value="Mrs">Mrs</option>
+                        <option value="Ms">Ms</option>
+                        <option value="Dr">Dr</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="fullname">Full Name *</label>
+                    <input type="text" id="fullname" name="fullname" required minlength="4" placeholder="e.g. Namubiru Grace">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required placeholder="e.g. name@domain.ug">
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number (+256...) *</label>
+                    <input type="tel" id="phone" name="phone" required pattern="\+256[0-9]{9}" title="Must start with +256 followed by exactly 9 digits" placeholder="+256700123456">
+                </div>
+
+                <div class="form-group">
+                    <label for="dob">Date of Birth *</label>
+                    <input type="date" id="dob" name="dob" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Gender *</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="gender" value="Male" required> Male</label>
+                        <label><input type="radio" name="gender" value="Female" required> Female</label>
+                        <label><input type="radio" name="gender" value="Prefer not to say" required> Prefer not to say</label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="region">Region of Residence *</label>
+                    <select id="region" name="region" required>
+                        <option value="" disabled selected>-- Select Region --</option>
+                        <option value="Central">Central</option>
+                        <option value="Eastern">Eastern</option>
+                        <option value="Northern">Northern</option>
+                        <option value="Western">Western</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Respondent Category *</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="category" value="ICT Professional" required> ICT Professional</label>
+                        <label><input type="radio" name="category" value="Government Officer" required> Government Officer</label>
+                        <label><input type="radio" name="category" value="Student" required> Student</label>
+                    </div>
+                </div>
+            </fieldset>
+
+            <button type="submit" class="btn-submit">Proceed to Skills Assessment</button>
+        </form>
+    </div>
+
+</body>
+</html>
